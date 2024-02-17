@@ -15,7 +15,7 @@ wanted to change how aplication information is retrieved and updates processed. 
 hosting changes it can be updated via the psTaskbarMenu file. Note: This .xmlini file is included in the 
 application folder and subsequently validation logic, so if validation is successful, the original URLs are 
 still configured. Validation takes place during upgrade and when the new Validate link is clicked on the 
-About user interface.
+About user interface. <br/>
 <br/>
 <h2>What does all of this mean?</h2>
 psTaskbarMenu verion 1.0.0.14 and below will not update automatically to 1.0.1.0.  
