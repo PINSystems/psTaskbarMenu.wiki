@@ -17,7 +17,7 @@ application folder and subsequently validation logic, so if validation is succes
 still configured. Validation takes place during upgrade and when the new Validate link is clicked on the 
 About user interface. <br/>
 <br/>
-<h2>What does all of this mean?</h2>
+<h2>What does this mean?</h2>
 psTaskbarMenu verion 1.0.0.14 and below will not update automatically to 1.0.1.0.  
 We apologize for the inconvenience, but these updates increase security substantially and are worth the pain.<br/>
 <br/>
