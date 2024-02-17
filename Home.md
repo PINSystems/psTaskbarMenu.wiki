@@ -7,7 +7,8 @@
 <br/>
 <hr/>
 <h1>News</h1>
-Version 1.0.1.0 has been released. This version includes a substantial upgrade to how application integrity 
+<b>Version 1.0.1.0 has been released!</b><br/>
+This version includes a substantial upgrade to how application integrity 
 is validated. Version details and downloads have moved (link above). psTaskbarMenu now validates the download 
 package hash before executing an update. It also includes file validation logic. Application files are hashed 
 and those hashes are compared against release file hashes. Along with adding these security features, we 
