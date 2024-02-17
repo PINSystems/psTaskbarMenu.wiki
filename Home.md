@@ -1,4 +1,4 @@
-<h1>Welcome to the psTaskbarMenu wiki!</h1>
+<h1>Welcome to the psTaskbarMenu Wiki!</h1>
 * Current Version: 1.0.1.0 <br/>
 * <a href="https://www.pinsystems.com/apps/psTaskbarMenu.aspx">Application Site/Documentation</a> <br/>
 * <a href="https://raw.githubusercontent.com/PINSystems/psTaskbarMenu_Release/main/psTaskbarMenu_1.0.1.0_history.txt">Version History</a> <br/>
