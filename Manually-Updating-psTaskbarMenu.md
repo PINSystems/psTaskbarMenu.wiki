@@ -1,4 +1,4 @@
-<h2>How do I manually upgrade psTaskbarMenu</h2>
+<h2>How do I manually upgrade psTaskbarMenu?</h2>
 1. Download the current version <br/>
    &nbsp;&nbsp;&nbsp;Save the zip file to somewhere accessible, like your desktop. <br/>
 2. Open psTaskbarMenu and go to the Settings UI <br/>
