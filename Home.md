@@ -23,7 +23,7 @@ psTaskbarMenu verion 1.0.0.14 and below will not update automatically to 1.0.1.0
 We apologize for the inconvenience, but these updates increase security substantially and are worth the pain.<br/>
 <br/>
 <h2>How do I upgrade from version 1.0.0.n to 1.0.1.0+?</h2>
-Please see: <a href="https://github.com/PINSystems/psTaskbarMenu/wiki/Manually-Updating-psTaskbarMenu">Manually Updating psTaskbarMenu</a> <br/>
+Please see: <a href="https://github.com/PINSystems/psTaskbarMenu/wiki/Manually-Upgrading-psTaskbarMenu">Manually Updating psTaskbarMenu</a> <br/>
 <br/>
 <h1>Coming Soon...</h1>
 * In the near future, hopefully v1.0.1.1, we'll get started researcing code signing. <br/>
